@@ -3,7 +3,9 @@ export const siteConfig = {
   courseName: "AI Editing Lab",
   courseFullTitle: "AI Editing Lab: Mobile + Desktop",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.skillblaze.net",
-  checkoutUrl: process.env.NEXT_PUBLIC_CHECKOUT_URL?.trim() || "",
+  checkoutUrl:
+    process.env.NEXT_PUBLIC_CHECKOUT_URL?.trim() ||
+    "https://rzp.io/rzp/AI-editing-lab",
   offerEndsAt: process.env.NEXT_PUBLIC_OFFER_ENDS_AT?.trim() || "",
   offerLoopMinutes: Number(process.env.NEXT_PUBLIC_OFFER_LOOP_MINUTES ?? "10") || 0,
   currency: "INR" as const,

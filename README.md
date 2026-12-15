@@ -8,7 +8,7 @@ CRO-focused redesign of the **SkillBlaze AI Editing Lab: Mobile + Desktop** cour
 - **Conversion-First Narrative**: Hero with above-the-fold ₹897 offer and course preview → Value proposition → AI in Action gallery → Filterable 14-module curriculum → AI short-film workflow → Course intro video → 4-stage learning journey → 5 project showcase lightbox previews → Instructor trust → Pricing & bonuses → FAQ accordion → Final CTA.
 - **Sticky Mobile CTA**: Appears on mobile once the hero CTA scrolls out of view and automatically hides when the pricing or footer sections are visible.
 - **Configurable Checkout & Real Countdown**:
-  - `NEXT_PUBLIC_CHECKOUT_URL`: Verified Razorpay destination (`https://rzp.io/rzp/AI-editing-lab`). If left empty, renders a dev-only warning and safe disabled control in production.
+  - `NEXT_PUBLIC_CHECKOUT_URL`: Optional override for the checkout URL; defaults directly to the verified Razorpay link (`https://rzp.io/rzp/AI-editing-lab`) without needing `.env.local`.
   - `NEXT_PUBLIC_OFFER_ENDS_AT`: Optional fixed ISO 8601 deadline timestamp (takes precedence if set).
   - `NEXT_PUBLIC_OFFER_LOOP_MINUTES`: Rolling countdown duration in minutes (`10` by default when `NEXT_PUBLIC_OFFER_ENDS_AT` is blank); automatically reloads the page and resets the timer when it reaches zero.
 - **Analytics Hooks (`components/analytics/`)**: Unified GTM / GA4 / Meta Pixel tracking (`view_item`, `view_course_content`, `play_course_preview`, `view_project`, `click_enroll`, `begin_checkout`) with duplicate-fire prevention.
@@ -21,10 +21,7 @@ CRO-focused redesign of the **SkillBlaze AI Editing Lab: Mobile + Desktop** cour
    npm install
    ```
 
-2. Configure environment variables (`.env.local` is pre-populated from `.env.example`):
-   ```bash
-   cp .env.example .env.local
-   ```
+2. *(Optional)* Configure environment variables only if you want to customize analytics IDs or override the default Razorpay checkout link / 10-minute timer (`cp .env.example .env.local`):
    Variables:
    - `NEXT_PUBLIC_CHECKOUT_URL` — Payment checkout link (`https://rzp.io/rzp/AI-editing-lab`)
    - `NEXT_PUBLIC_OFFER_ENDS_AT` — Optional fixed ISO timestamp (e.g. `2026-12-31T23:59:59+05:30`)
