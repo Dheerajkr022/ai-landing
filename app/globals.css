@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #050510;
+  --bg-secondary: #080b22;
+  --bg-card: #10152e;
+  --accent-purple: #8b35ff;
+  --accent-violet: #b44cff;
+  --accent-cyan: #25d9ff;
+  --accent-magenta: #ff4fd8;
+  --accent-yellow: #ffd45a;
+  --text-primary: #f8f8ff;
+  --text-secondary: #b8bcd1;
+}
+
+@theme inline {
+  --color-background: var(--bg-primary);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Subtle studio grid backdrop */
+.bg-studio-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Subtle noise grain overlay using CSS radial dots */
+.bg-subtle-vignette {
+  background: radial-gradient(
+    ellipse 80% 50% at 50% -10%,
+    rgba(139, 53, 255, 0.18),
+    rgba(37, 217, 255, 0.06) 45%,
+    transparent 75%
+  );
+}
+
+/* Visible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid #25d9ff;
+  outline-offset: 3px;
+}
+
+@keyframes marquee-scroll-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
+
+.animate-marquee-left {
+  animation: marquee-scroll-left 45s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right {
+  animation: marquee-scroll-right 50s linear infinite;
+  will-change: transform;
+}
+
+.animate-review-marquee-left {
+  animation: marquee-scroll-left 95s linear infinite;
+  will-change: transform;
+}
+
+.animate-review-marquee-right {
+  animation: marquee-scroll-right 105s linear infinite;
+  will-change: transform;
+}
+
+.marquee-group:hover .animate-marquee-left,
+.marquee-group:hover .animate-marquee-right,
+.marquee-group:hover .animate-review-marquee-left,
+.marquee-group:hover .animate-review-marquee-right {
+  animation-play-state: paused;
+}
+
+@keyframes cta-shine-sweep {
+  0% {
+    transform: translateX(-150%) skewX(-20deg);
+  }
+  36%,
+  100% {
+    transform: translateX(280%) skewX(-20deg);
+  }
+}
+
+.animate-cta-shine {
+  animation: cta-shine-sweep 3.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-review-marquee-left,
+  .animate-review-marquee-right {
+    animation: none;
+    transform: none;
+  }
+
+  .animate-cta-shine {
+    animation: none;
+    display: none;
+  }
+}
