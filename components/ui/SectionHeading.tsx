@@ -9,7 +9,7 @@ export function SectionHeading({
 }: {
   eyebrow?: string;
   title: string;
-  description?: string;
+  description?: ReactNode;
   align?: "left" | "center";
   accent?: "cyan" | "purple" | "yellow";
 }) {

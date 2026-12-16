@@ -78,7 +78,7 @@ export const heroContent = {
   proofPoints: [
     "Complete course in one ₹897 payment (no upsells)",
     "14 modules, 150+ lessons & 21+ hours of learning",
-    "Desktop (Premiere Pro, DaVinci Resolve, Filmora) + Mobile (VN, Insta Edits)",
+    "Desktop (Premiere Pro, DaVinci Resolve, Filmora), Mobile (VN, Insta Edits) & AI Tools (MidJourney, RunwayML, KlingAI)",
   ],
   reassurance: "One-time payment of ₹897 · Full course access with no hidden charges or compulsory upgrades.",
 };
@@ -93,20 +93,20 @@ export const valueOutcomes: ValueOutcome[] = [
     accent: "purple",
   },
   {
-    id: "desktop-mobile",
-    title: "Master Desktop & Mobile Tools Together",
-    description:
-      "Learn industry-standard desktop editors — Adobe Premiere Pro, DaVinci Resolve, and Filmora — plus mobile editing on VN Editor and Insta Edits.",
-    icon: "smartphone",
-    accent: "cyan",
-  },
-  {
     id: "ai-workflows",
     title: "Use AI as Your Creative Partner",
     description:
       "Integrate AI prompt planning, image creation, image-to-video generation, AI voice enhancement, remixing, and AI cutout tools into your workflow.",
     icon: "workflow",
     accent: "magenta",
+  },
+  {
+    id: "desktop-mobile",
+    title: "Master Desktop & Mobile Tools Together",
+    description:
+      "Learn industry-standard desktop editors — Adobe Premiere Pro, DaVinci Resolve, and Filmora — plus mobile editing on VN Editor and Insta Edits.",
+    icon: "smartphone",
+    accent: "cyan",
   },
   {
     id: "real-projects",

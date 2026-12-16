@@ -32,9 +32,13 @@ export function PricingSection() {
                     <p className="text-xs font-semibold tracking-wider text-[#25D9FF] uppercase">
                       AI Editing Lab: Mobile + Desktop
                     </p>
-                    <div className="mt-2 flex items-baseline gap-3">
+                    <div className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
                       <span className="text-4xl font-extrabold tracking-tight text-[#FFD45A] sm:text-5xl">
                         {siteConfig.priceFormatted}
+                      </span>
+                      <span className="text-xl font-semibold text-[#B8BCD1]/75 line-through sm:text-2xl">
+                        <span className="sr-only">Regular price </span>
+                        {siteConfig.compareAtPriceFormatted}
                       </span>
                       <span className="text-sm font-medium text-[#B8BCD1]">
                         One-time payment

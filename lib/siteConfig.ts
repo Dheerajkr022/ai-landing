@@ -11,6 +11,7 @@ export const siteConfig = {
   currency: "INR" as const,
   priceValue: 897,
   priceFormatted: "₹897",
+  compareAtPriceFormatted: "₹1,397",
   primaryCtaLabel: "Enrol Now – ₹897",
   secondaryCtaLabel: "Explore Course Content",
   analytics: {

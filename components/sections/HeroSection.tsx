@@ -189,8 +189,8 @@ export function HeroSection() {
 
             <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
               {[
-                { icon: Film, label: "14 Modules", sub: "Structured path" },
-                { icon: Clock, label: "21+ Hours", sub: "150+ lessons" },
+                { icon: Film, label: "150+ Lessons", sub: "14 Modules" },
+                { icon: Clock, label: "21+ Hours", sub: "Practical learning" },
                 { icon: BookOpen, label: "Free eBook", sub: "Included" },
                 { icon: Award, label: "Certificate", sub: "On completion" },
               ].map((stat) => {
@@ -198,9 +198,9 @@ export function HeroSection() {
                 return (
                   <div
                     key={stat.label}
-                    className="rounded-xl border border-white/10 bg-[#080B22]/90 px-3 py-2.5"
+                    className="rounded-xl border border-white/10 bg-[#080B22]/90 px-2.5 py-2.5"
                   >
-                    <div className="flex items-center gap-1.5 text-xs font-semibold text-[#F8F8FF]">
+                    <div className="flex items-center gap-1.5 text-[11px] font-semibold whitespace-nowrap text-[#F8F8FF] xl:text-xs">
                       <Icon className="h-3.5 w-3.5 shrink-0 text-[#25D9FF]" aria-hidden="true" />
                       <span>{stat.label}</span>
                     </div>

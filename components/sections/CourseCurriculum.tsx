@@ -83,7 +83,15 @@ export function CourseCurriculum() {
         <SectionHeading
           eyebrow="Complete 14-Module Curriculum"
           title="What’s Included in AI Editing Lab"
-          description="14 modules and 150+ video lessons (21+ hours of learning) covering creative foundations, desktop tools, mobile editing, and complete AI projects."
+          description={
+            <>
+              <strong className="font-semibold text-[#25D9FF]">14 modules</strong>,{" "}
+              <strong className="font-semibold text-[#FFD45A]">150+ video lessons</strong>, and{" "}
+              <strong className="font-semibold text-[#d9a8ff]">21+ hours of learning</strong>{" "}
+              covering creative foundations, desktop tools, mobile editing, and complete{" "}
+              <strong className="font-semibold text-[#25D9FF]">AI projects</strong>.
+            </>
+          }
         />
 
         <div className="marquee-mask mt-8 space-y-3 overflow-hidden py-1">
