@@ -128,7 +128,7 @@ export function HeroSection() {
           >
             <EnrollButton location="hero" size="lg" variant="primary" />
             <a
-              href="#curriculum"
+              href="#what-youll-learn"
               className="inline-flex items-center justify-center rounded-xl border border-white/15 bg-[#10152E]/80 px-6 py-4 text-sm font-semibold text-[#F8F8FF] transition-colors hover:border-[#25D9FF]/50 hover:bg-[#151c3d] sm:text-base"
             >
               {siteConfig.secondaryCtaLabel}

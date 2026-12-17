@@ -60,7 +60,7 @@ export function StudentReviews() {
   const rowTwo = studentReviews.slice(10, 20);
 
   return (
-    <section className="py-16 sm:py-24">
+    <section className="border-y border-white/10 bg-[#080B22]/60 py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <RevealSection>
           <SectionHeading

@@ -9,7 +9,7 @@ export function InstructorSection() {
   return (
     <section
       id="instructor"
-      className="scroll-mt-20 border-y border-white/10 bg-[#080B22]/60 py-16 sm:py-24"
+      className="scroll-mt-20 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <RevealSection>

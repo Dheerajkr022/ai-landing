@@ -24,6 +24,9 @@ export const siteConfig = {
     phoneDisplay: "+91 99208 99207",
     whatsappUrl:
       "https://api.whatsapp.com/send?phone=9920899207&text=Hi%20SkillBlazeTeam%20requesting%20a%20callback.%20Thanks.",
+    whatsappCommunityUrl: "https://chat.whatsapp.com/KXaNoYlPt4K379rXbvNwjd",
+    coursePortalUrl:
+      "https://www.skillblaze.net/challenge-page/ai-editing-lab?programId=69e7a6ec-c84b-4586-bfeb-b7ea73f05c36",
   },
   socialLinks: [
     { label: "YouTube", href: "https://www.youtube.com/@SkillBlazeAI" },
@@ -48,7 +51,7 @@ export const siteConfig = {
   ],
   navLinks: [
     { label: "Course", href: "#course" },
-    { label: "What You'll Learn", href: "#curriculum" },
+    { label: "What You'll Learn", href: "#what-youll-learn" },
     { label: "Projects", href: "#projects" },
     { label: "Instructor", href: "#instructor" },
     { label: "FAQ", href: "#faq" },

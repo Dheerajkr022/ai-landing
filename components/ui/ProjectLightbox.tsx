@@ -21,7 +21,15 @@ function formatTime(seconds: number): string {
   return `${mins}:${String(secs).padStart(2, "0")}`;
 }
 
-function LightboxPlayer({ item }: { item: LightboxMedia }) {
+function LightboxPlayer({
+  item,
+  completionMode = "enroll",
+  onClose,
+}: {
+  item: LightboxMedia;
+  completionMode?: "enroll" | "replay";
+  onClose: () => void;
+}) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(true);
   const [hasEnded, setHasEnded] = useState(false);
@@ -103,7 +111,37 @@ function LightboxPlayer({ item }: { item: LightboxMedia }) {
 
       {hasEnded ? (
         <div className="relative z-10 flex min-h-[260px] flex-col items-center justify-center bg-[#050510]/92 px-5 py-6 text-center backdrop-blur-md sm:absolute sm:inset-0">
-          {!showPurchase ? (
+          {completionMode === "replay" ? (
+            <div className="max-w-md space-y-4">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-[#25D9FF]/35 bg-[#25D9FF]/12 px-3 py-1 text-xs font-semibold text-[#25D9FF]">
+                <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Onboarding Video Complete</span>
+              </div>
+
+              <h4 className="text-lg font-bold text-[#F8F8FF] sm:text-2xl">
+                {item.title}
+              </h4>
+
+              <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+                <button
+                  type="button"
+                  onClick={handleReplay}
+                  className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-white/15 bg-gradient-to-r from-[#8B35FF] via-[#B44CFF] to-[#FF4FD8] px-5 py-3 text-sm font-semibold text-[#F8F8FF] shadow-[0_8px_24px_rgba(139,53,255,0.4)] transition-transform hover:scale-[1.02]"
+                >
+                  <RotateCcw className="h-4 w-4" aria-hidden="true" />
+                  <span>Replay Video</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={onClose}
+                  className="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-[#10152E] px-5 py-3 text-sm font-semibold text-[#F8F8FF] transition-colors hover:border-white/35 hover:bg-[#192145]"
+                >
+                  <span>Close</span>
+                </button>
+              </div>
+            </div>
+          ) : !showPurchase ? (
             <div className="max-w-md space-y-4">
               <div className="inline-flex items-center gap-1.5 rounded-full border border-[#25D9FF]/35 bg-[#25D9FF]/12 px-3 py-1 text-xs font-semibold text-[#25D9FF]">
                 <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
@@ -213,9 +251,11 @@ function LightboxPlayer({ item }: { item: LightboxMedia }) {
 export function ProjectLightbox({
   item,
   onClose,
+  completionMode = "enroll",
 }: {
   item: LightboxMedia | null;
   onClose: () => void;
+  completionMode?: "enroll" | "replay";
 }) {
   const prefersReduced = useReducedMotion();
 
@@ -276,7 +316,12 @@ export function ProjectLightbox({
               </button>
             </div>
 
-            <LightboxPlayer key={item.videoSrc} item={item} />
+            <LightboxPlayer
+              key={item.videoSrc}
+              item={item}
+              completionMode={completionMode}
+              onClose={onClose}
+            />
 
             {item.caption ? (
               <p className="border-t border-white/10 px-5 py-3.5 text-sm text-[#B8BCD1]">

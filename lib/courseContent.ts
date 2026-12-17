@@ -69,6 +69,81 @@ export type StudentReview = {
   quote: string;
 };
 
+export type OnboardingVideo = {
+  id: string;
+  step: string;
+  title: string;
+  description: string;
+  poster: string;
+  videoSrc: string;
+  width: number;
+  height: number;
+};
+
+export const thankYouContent = {
+  eyebrow: "You're All Set · Happy Learning!",
+  title: "Welcome to AI Editing Lab",
+  subtitle:
+    "Your learning journey starts here. Thank you for enrolling — we're excited to have you with us! Before you begin, please watch these short onboarding videos to understand how to access your course, use the learning platform, and connect with our community.",
+  welcomeVideo: {
+    id: "ty-welcome",
+    step: "Welcome",
+    title: "Thank You & Welcome Video",
+    description: "A quick welcome message before you start your AI Editing Lab journey.",
+    poster: "/images/skillblaze/poster-ty-welcome.jpg",
+    videoSrc:
+      "https://video.wixstatic.com/video/b02035_6b2f3cd07f89455fa3ce7675c96f0c8a/480p/mp4/file.mp4",
+    width: 854,
+    height: 480,
+  },
+  onboardingVideos: [
+    {
+      id: "ty-web-access",
+      step: "Step 01",
+      title: "Course Web Access Instructions",
+      description: "How to log in and navigate all 14 modules on desktop or web.",
+      poster: "/images/skillblaze/poster-ty-web-access.jpg",
+      videoSrc:
+        "https://video.wixstatic.com/video/b02035_ddf6c2121130493499ebe71ab20bc5ef/480p/mp4/file.mp4",
+      width: 860,
+      height: 480,
+    },
+    {
+      id: "ty-mobile-app",
+      step: "Step 02",
+      title: "Mobile App Onboarding",
+      description: "How to access and learn AI Editing Lab directly from the mobile app.",
+      poster: "/images/skillblaze/poster-ty-mobile-app.jpg",
+      videoSrc:
+        "https://video.wixstatic.com/video/b02035_37c83e0617184095bfb84ec07cce8d4c/480p/mp4/file.mp4",
+      width: 854,
+      height: 480,
+    },
+    {
+      id: "ty-support-qa",
+      step: "Step 03",
+      title: "Support, Community & Live Q&A",
+      description: "How to reach support with screenshots, join live Q&A calls, and connect with peers.",
+      poster: "/images/skillblaze/poster-ty-support-qa.jpg",
+      videoSrc:
+        "https://video.wixstatic.com/video/b02035_658468ca40af452fa9717f63d4ef652e/480p/mp4/file.mp4",
+      width: 854,
+      height: 480,
+    },
+    {
+      id: "ty-quick-info",
+      step: "Step 04",
+      title: "Quick Instructions & Important Info",
+      description: "Key notes on profile setup, certificate name accuracy, and getting started smoothly.",
+      poster: "/images/skillblaze/poster-ty-quick-info.jpg",
+      videoSrc:
+        "https://video.wixstatic.com/video/b02035_969a81a844c44bbe848ffecfceca7e82/480p/mp4/file.mp4",
+      width: 854,
+      height: 480,
+    },
+  ] satisfies OnboardingVideo[],
+};
+
 export const heroContent = {
   announcementText: "AI Editing Lab: Mobile + Desktop — 14 Modules, 150+ Lessons, 21+ Hours · ₹897 One-Time Payment",
   eyebrow: "SKILLBLAZE PRESENTS · AI EDITING LAB",

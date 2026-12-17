@@ -48,6 +48,12 @@ CRO-focused redesign of the **SkillBlaze AI Editing Lab: Mobile + Desktop** cour
 app/
   layout.tsx
   page.tsx
+  ai-editing-lab/
+    page.tsx
+  thank-you/
+    page.tsx
+  ael-thankyou/
+    page.tsx
   globals.css
 components/
   analytics/

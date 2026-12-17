@@ -8,7 +8,6 @@ import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { ValueProposition } from "@/components/sections/ValueProposition";
 import { AIExamples } from "@/components/sections/AIExamples";
-import { CourseCurriculum } from "@/components/sections/CourseCurriculum";
 import { ShortFilmWorkflow } from "@/components/sections/ShortFilmWorkflow";
 import { ProjectShowcase } from "@/components/sections/ProjectShowcase";
 import { InstructorSection } from "@/components/sections/InstructorSection";
@@ -52,7 +51,6 @@ export default function HomePage() {
         <HeroSection />
         <ValueProposition />
         <AIExamples />
-        <CourseCurriculum />
         <ShortFilmWorkflow />
         <ProjectShowcase />
         <InstructorSection />
