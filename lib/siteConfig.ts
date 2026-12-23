@@ -24,6 +24,10 @@ export const siteConfig = {
     phoneDisplay: "+91 99208 99207",
     whatsappUrl:
       "https://api.whatsapp.com/send?phone=9920899207&text=Hi%20SkillBlazeTeam%20requesting%20a%20callback.%20Thanks.",
+    whatsappEnrolledUrl:
+      "https://api.whatsapp.com/send?phone=9920899207&text=Hello%20I%20have%20enrolled%20in%20AI%20Editing%20Lab%20My%20Name%20is%20%3A%20",
+    whatsappLiveClassesUrl:
+      "https://api.whatsapp.com/send?phone=9920899207&text=Hello%20I%20have%20enrolled%20in%20AI%20Editing%20Lab.%20I%20am%20interested%20in%20Live%20Classes.%20My%20Name%20is%20%3A%20",
     whatsappCommunityUrl: "https://chat.whatsapp.com/KXaNoYlPt4K379rXbvNwjd",
     coursePortalUrl:
       "https://www.skillblaze.net/challenge-page/ai-editing-lab?programId=69e7a6ec-c84b-4586-bfeb-b7ea73f05c36",

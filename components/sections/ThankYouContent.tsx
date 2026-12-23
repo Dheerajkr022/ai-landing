@@ -4,10 +4,12 @@ import { useState } from "react";
 import Image from "next/image";
 import {
   CheckCircle2,
+  ChevronRight,
   ExternalLink,
   Mail,
   MessageCircle,
   Play,
+  Rocket,
   ShieldCheck,
   UserCheck,
   Users,
@@ -176,6 +178,64 @@ export function ThankYouContent() {
               </StaggerItem>
             ))}
           </StaggerGrid>
+
+          {/* Community & Direct WhatsApp Action Buttons */}
+          <div className="mt-12 grid gap-4 md:grid-cols-3">
+            {[
+              {
+                title: "Join Our Community",
+                subtitle: "Get Access Now",
+                href: siteConfig.contact.whatsappCommunityUrl,
+              },
+              {
+                title: "Introduce Yourself to Our Team",
+                subtitle: "So We Can Support You Better",
+                href: siteConfig.contact.whatsappEnrolledUrl,
+              },
+              {
+                title: "Interested in Live Classes?",
+                subtitle: "We Will Share Details",
+                href: siteConfig.contact.whatsappLiveClassesUrl,
+              },
+            ].map((action) => (
+              <a
+                key={action.title}
+                href={action.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-3.5 rounded-2xl border border-[#25D366]/55 bg-[#041d11]/90 px-4 py-3.5 shadow-[0_0_24px_rgba(37,211,102,0.2)] transition-all hover:border-[#25D366] hover:bg-[#072a19] hover:shadow-[0_0_32px_rgba(37,211,102,0.35)]"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#25D366]/60 bg-[#25D366]/15 text-[#25D366]">
+                  <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <span className="h-8 w-px shrink-0 bg-white/15" aria-hidden="true" />
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm leading-snug font-bold text-[#F8F8FF] sm:text-[15px]">
+                    {action.title}
+                  </span>
+                  <span className="mt-0.5 block text-xs leading-snug text-[#B8BCD1]">
+                    {action.subtitle}
+                  </span>
+                </span>
+                <ChevronRight
+                  className="h-5 w-5 shrink-0 text-[#F8F8FF]/80 transition-transform group-hover:translate-x-0.5 group-hover:text-[#25D366]"
+                  aria-hidden="true"
+                />
+              </a>
+            ))}
+          </div>
+
+          <div className="mt-10 flex flex-col items-center text-center">
+            <div className="inline-flex items-center gap-2.5 rounded-2xl border border-[#B44CFF]/50 bg-[#10152E]/90 px-5 py-2.5 shadow-[0_0_28px_rgba(180,76,255,0.25)]">
+              <Rocket className="h-5 w-5 text-[#FFD45A]" aria-hidden="true" />
+              <span className="text-lg font-extrabold tracking-tight text-[#F8F8FF] sm:text-xl">
+                You&apos;re All Set!
+              </span>
+            </div>
+            <p className="mt-2.5 text-base font-bold text-[#B8BCD1] sm:text-lg">
+              Happy Learning!
+            </p>
+          </div>
         </div>
       </section>
 
@@ -219,7 +279,7 @@ export function ThankYouContent() {
 
               <div className="mt-5 space-y-2.5">
                 <a
-                  href={siteConfig.contact.whatsappUrl}
+                  href={siteConfig.contact.whatsappEnrolledUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-xl border border-white/15 bg-[#080B22] px-4 py-2.5 text-sm font-medium text-[#F8F8FF] transition-colors hover:border-[#FFD45A]/50"
