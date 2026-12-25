@@ -17,7 +17,7 @@ export const siteConfig = {
   analytics: {
     gtmId: process.env.NEXT_PUBLIC_GTM_ID?.trim() || "",
     ga4Id: process.env.NEXT_PUBLIC_GA4_ID?.trim() || "",
-    metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() || "",
+    metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() || "1390810052334049",
   },
   contact: {
     email: "skillblaze.ai@gmail.com",
